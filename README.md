@@ -1,6 +1,6 @@
 # Atención al cliente en Telegram con IA y Python
 
-Código del [artículo 2135 de elblogdeia.blog](https://elblogdeia.blog/?p=2135). El bot responde consultas de horario y contacto con reglas locales. Si una pregunta no coincide, puede clasificarla con la API de OpenAI y seleccionar una respuesta aprobada.
+El bot responde consultas de horario y contacto con reglas locales. Si una pregunta no coincide, puede clasificarla con la API de OpenAI y seleccionar una respuesta aprobada.
 
 ## Requisitos
 
